@@ -19,7 +19,7 @@ Currently seeking Data Analyst / BI Analyst roles focused on business insights a
 - Housing Market Analytics (Google BigQuery)
 - Retail Brand Performance (Azure SQL Database)
 
-📌 Across projects, I have worked on:
+### 📌 Across projects, I have worked on
 - Data ingestion & cleaning
 - Business KPI modeling
 - Multi-page dashboards
