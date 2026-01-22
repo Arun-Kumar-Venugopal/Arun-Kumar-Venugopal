@@ -1,7 +1,7 @@
 ## 👋 Hi, I’m Arun Kumar Venugopal
 
 Data Analyst / Power BI Developer with hands-on experience building
-end-to-end BI solutions using SQL, Cloud Databases, and Power BI.Experienced in Python for exploratory data analysis, predictive modeling, and insight generation.
+end-to-end BI solutions using SQL, Cloud Databases, and Power BI.Hands-on experience using Python for exploratory data analysis, predictive modeling, and insight generation.
 
 ### What I’m looking for
 Currently seeking Data Analyst / BI Analyst roles focused on business insights and decision support.
@@ -19,11 +19,12 @@ Currently seeking Data Analyst / BI Analyst roles focused on business insights a
 - Housing Market Analytics (Google BigQuery)
 - Retail Brand Performance (Azure SQL Database)
 
-📌 All projects include:
+📌 Across projects, I have worked on:
 - Data ingestion & cleaning
 - Business KPI modeling
 - Multi-page dashboards
 - Power BI Service deployment
+- Python-based analysis for exploratory insights (project-specific)
 
 ### 📫 Contact
 - LinkedIn: www.linkedin.com/in/arun-kumar-venugopal-7434942b3
